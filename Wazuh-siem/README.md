@@ -86,7 +86,7 @@ The agent is configured to monitor the directory in real time. After the initial
 
  Add evidence after validation:
 ![File integrity events](screenshots/06-fim-events.png)
-![File content changes](screenshots/07-file-deleted.png)
+![File content changes](screenshots/07-file_deleted.png)
 
 
 [Incident report — INC-002](reports/INC-002-File-Modification.md) | [FIM configuration example](configs/fim-config.xml)
