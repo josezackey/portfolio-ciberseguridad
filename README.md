@@ -15,7 +15,6 @@ investigación de incidentes y automatización.
 
 ## Proyectos
 
-Próximamente:
 - Análisis de tráfico de red con Wireshark
 - Investigación de phishing
 - Análisis de logs con Python
