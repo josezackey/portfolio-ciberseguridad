@@ -11,7 +11,7 @@ CompTIA Security+ certified, currently transitioning into cybersecurity with a f
 | Project | Technologies | Status |
 | --- | --- | --- |
 | [Wazuh SIEM/XDR Home Lab](./Wazuh-siem) | Wazuh, Linux, VirtualBox | Operational |
-| [Phishing Email Investigation](./Phising-Analysis) | PowerShell, Email Security, MITRE ATT&CK | Completed |
+| [Phishing Email Investigation](./Phishing-analysis) | PowerShell, Email Security, MITRE ATT&CK | Completed |
 | Network Traffic Analysis | Wireshark, TCP/IP | Planned |
 | Windows Endpoint Monitoring | Wazuh, Sysmon | Planned |
 | Log Analysis and Automation | Python | Planned |
