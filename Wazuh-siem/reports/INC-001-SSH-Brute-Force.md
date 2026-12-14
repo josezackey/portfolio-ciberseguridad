@@ -35,9 +35,7 @@ This exercise evaluates the detection of repeated failed SSH authentication atte
 
 ## Evidence
 
-<!-- Uncomment once the actual screenshot is uploaded:
-![SSH alert details](../screenshots/05-ssh-alert-details.png)
--->
+![SSH alerts](screenshots/04-ssh-alerts.png)
 
 ## Recommended Response
 
