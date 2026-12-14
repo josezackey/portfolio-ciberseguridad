@@ -15,7 +15,7 @@ This exercise evaluates Wazuh's ability to detect changes to files in a monitore
 | Date and time | December 11, 2026 – 16:16:37 to 16:16:42 |
 | Affected endpoint | Ubuntu-Endpoint (Agent ID: 001) |
 | Monitored directory | /opt/soc-lab |
-| Modified file | /opt/soc-lab/suspicious.txt |
+| Affected file | /opt/soc-lab/suspicious.txt |
 | Observed event types | 	File creation and file deletion |
 | Wazuh rule IDs and levels | 	554 (Level 5), 553 (Level 7) |
 
