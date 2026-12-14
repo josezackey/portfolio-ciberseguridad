@@ -13,14 +13,17 @@ This exercise evaluates the detection of repeated failed SSH authentication atte
 
 | Field | Observed value |
 | --- | --- |
-| Date and time (include timezone) | TBD |
-| Affected endpoint | TBD |
-| Source IP | TBD |
-| Target account | TBD |
-| Wazuh rule ID and level | TBD |
-| Number of observed failures | TBD |
-| Correlated alert observed | TBD |
-| Successful authentication observed | TBD |
+| Date and time | December 9, 2026 – 21:20:35 to 21:20:45 |
+| Affected endpoint | Ubuntu-Endpoint |
+| Source IP | 192.168.56.1 |
+| Target account | analyst |
+| Wazuh rule ID and level | 5760 - 5 |
+| Number of observed failures | 3 |
+| Agent ID |	001 |
+| Rule description | sshd: authentication failed |
+| Attack type | Simulated SSH password guessing |
+| MITRE ATT&CK technique | T1110.001 – Password Guessing |
+| Additional MITRE technique |T1021.004 – SSH |
 
 ## Investigation
 
