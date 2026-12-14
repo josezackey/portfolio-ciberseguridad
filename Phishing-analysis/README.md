@@ -73,6 +73,18 @@ No malicious execution or actual compromise occurred during the exercise.
 
 [Extracted indicators](iocs/indicators.csv)
 
+## Key Findings
+
+| Indicator | Finding | Risk |
+| --- | --- | --- |
+| Sender mismatch | From and Reply-To domains differ | Medium |
+| SPF | Fail (simulated) | Medium |
+| DKIM | None (simulated) | Medium |
+| DMARC | Fail (simulated) | High |
+| Social engineering | Urgency and account suspension | High |
+| External URL | Unrelated destination domain | High |
+| Attachments | None | N/A |
+
 ## Skills Demonstrated
 
 - SOC alert triage
