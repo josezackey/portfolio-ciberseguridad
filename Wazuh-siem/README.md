@@ -10,7 +10,6 @@ This project documents a controlled home SOC lab designed to develop practical s
 
 The lab builds on my professional background in network operations, including alarm monitoring, incident troubleshooting and network infrastructure support, and applies these skills to cybersecurity operations.
 
-**Project status:** In progress. Results and screenshots will be added after each test is validated.
 
 ## Objectives
 
@@ -35,8 +34,6 @@ Windows Host (VirtualBox)
             Wazuh Agent, SSH logs and FIM
 ```
 
-Both virtual machines use NAT for internet access and a host-only adapter for private lab communication. The subnet above is an example; update it if your configuration differs.
-
 ## Tools and Technologies
 
 | Tool | Purpose |
@@ -51,7 +48,7 @@ Both virtual machines use NAT for internet access and a host-only adapter for pr
 
 The deployment procedure consists of installing the Wazuh central components, accessing the dashboard, installing the Linux agent and verifying connectivity and agent status.
 
-**Validation:** Confirm that all central services are running and the endpoint is listed as Active.
+**Validation:**
 
 
 ![Network connectivity](screenshots/01-network-connectivity.png)
@@ -67,9 +64,8 @@ The test involves manually generating failed authentication attempts, reviewing 
 
 **MITRE ATT&CK:** T1110 — Brute Force (applicable if the observed pattern supports this classification).
 
-**Result:** Pending validation. Record whether individual failures or a correlated brute-force alert were observed.
+**Result:** 
 
-Add evidence after validation:
 ![SSH alerts](screenshots/04-ssh-alerts.png)
 ![SSH alert details](screenshots/05-ssh-alert-details.png)
 
@@ -82,11 +78,10 @@ Add evidence after validation:
 
 The agent is configured to monitor the directory in real time. After the initial scan completes, controlled file changes are performed and the corresponding alerts are investigated in Wazuh.
 
-**Result:** Pending validation. Record the observed actions, rule IDs and whether content differences were captured.
+**Result:** 
 
- Add evidence after validation:
 ![File integrity events](screenshots/06-fim-events.png)
-![File content changes](screenshots/07-file-changes.png)
+![File content changes](screenshots/07-file_deleted.png)
 
 
 [Incident report — INC-002](reports/INC-002-File-Modification.md) | [FIM configuration example](configs/fim-config.xml)

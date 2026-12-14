@@ -3,7 +3,6 @@
 **Analyst:** José Zacarés Cobos  
 **Environment:** Home SOC Lab  
 **Detection source:** Wazuh FIM  
-**Status:** Pending validation — controlled simulation
 
 ## Executive Summary
 
@@ -13,13 +12,12 @@ This exercise evaluates Wazuh's ability to detect changes to files in a monitore
 
 | Field | Observed value |
 | --- | --- |
-| Date and time (include timezone) | TBD |
-| Affected endpoint | TBD |
+| Date and time | December 11, 2026 – 16:16:37 to 16:16:42 |
+| Affected endpoint | Ubuntu-Endpoint (Agent ID: 001) |
 | Monitored directory | /opt/soc-lab |
-| Modified file | TBD |
-| Observed event types | TBD |
-| Wazuh rule IDs and levels | TBD |
-| Content difference captured | TBD |
+| Affected file | /opt/soc-lab/suspicious.txt |
+| Observed event types | 	File creation and file deletion |
+| Wazuh rule IDs and levels | 	554 (Level 5), 553 (Level 7) |
 
 ## Investigation
 
@@ -31,10 +29,7 @@ This exercise evaluates Wazuh's ability to detect changes to files in a monitore
 
 ## Evidence
 
-<!-- Uncomment after uploading your screenshots:
-![FIM events](../screenshots/06-fim-events.png)
-![File content changes](../screenshots/07-file-changes.png)
--->
+![File integrity events](../screenshots/06-fim-events.png)
 
 ## Recommended Response
 
@@ -44,4 +39,12 @@ This exercise evaluates Wazuh's ability to detect changes to files in a monitore
 
 ## Conclusion
 
-Pending validation. Record the changes detected, any missing events, and the final incident classification based on the actual evidence.
+Wazuh File Integrity Monitoring successfully detected file creation and deletion activities within the monitored directory /opt/soc-lab, generating alerts associated with rule IDs 554 and 553.
+
+The investigation identified the affected endpoint, the affected file, and the chronological sequence of events.
+
+In a production environment, unauthorized file creation or deletion could indicate malicious activity, malware deployment, data destruction, or attempts to remove evidence.
+
+No file content modification or content difference was captured during this simulation, and no actual system compromise was established.
+
+This laboratory demonstrated the effectiveness of Wazuh FIM in detecting filesystem changes and providing visibility into potentially unauthorized activities.

@@ -1,4 +1,6 @@
 <!-- Example snippet: merge the directories entry into the existing agent syscheck block. Use only a dedicated lab directory with non-sensitive files. -->
 <syscheck>
-  <directories realtime="yes" report_changes="yes">/opt/soc-lab</directories>
+  <directories  check_all="yes"
+                realtime="yes"  
+                report_changes="yes">/opt/soc-lab</directories>
 </syscheck>

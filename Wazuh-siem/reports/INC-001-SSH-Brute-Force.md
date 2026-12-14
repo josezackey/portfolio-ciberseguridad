@@ -3,7 +3,6 @@
 **Analyst:** José Zacarés Cobos  
 **Environment:** Home SOC Lab  
 **Detection source:** Wazuh SIEM  
-**Status:** Pending validation — controlled simulation
 
 ## Executive Summary
 
@@ -13,14 +12,17 @@ This exercise evaluates the detection of repeated failed SSH authentication atte
 
 | Field | Observed value |
 | --- | --- |
-| Date and time (include timezone) | TBD |
-| Affected endpoint | TBD |
-| Source IP | TBD |
-| Target account | TBD |
-| Wazuh rule ID and level | TBD |
-| Number of observed failures | TBD |
-| Correlated alert observed | TBD |
-| Successful authentication observed | TBD |
+| Date and time | December 9, 2026 – 21:20:35 to 21:20:45 |
+| Affected endpoint | Ubuntu-Endpoint |
+| Source IP | 192.168.56.1 |
+| Target account | analyst |
+| Wazuh rule ID and level | 5760 - 5 |
+| Number of observed failures | 3 |
+| Agent ID |	001 |
+| Rule description | sshd: authentication failed |
+| Attack type | Simulated SSH password guessing |
+| MITRE ATT&CK technique | T1110.001 – Password Guessing |
+| Additional MITRE technique |T1021.004 – SSH |
 
 ## Investigation
 
@@ -32,9 +34,7 @@ This exercise evaluates the detection of repeated failed SSH authentication atte
 
 ## Evidence
 
-<!-- Uncomment once the actual screenshot is uploaded:
-![SSH alert details](../screenshots/05-ssh-alert-details.png)
--->
+![SSH alerts](../screenshots/04-ssh-alerts.png)
 
 ## Recommended Response
 
@@ -44,4 +44,10 @@ This exercise evaluates the detection of repeated failed SSH authentication atte
 
 ## Conclusion
 
-Pending validation. Document the observed outcome, severity assessment, limitations and whether the simulation can be closed. Do not equate missing evidence with proof that no compromise occurred.
+The simulated SSH password-guessing activity was successfully detected by Wazuh, generating three authentication failure alerts associated with rule ID 5760.
+
+The investigation identified a common source IP address and target account, indicating a pattern consistent with repeated authentication attempts.
+
+Although no successful authentication was observed in the filtered events, this type of activity could potentially lead to unauthorized access if weak credentials were used. The available evidence was insufficient to confirm a brute-force attack or system compromise.
+
+This laboratory demonstrated the effectiveness of Wazuh in detecting suspicious authentication activity and supporting security incident investigations.
