@@ -1,8 +1,0 @@
-Type,Value,Description,Classification
-Email,support@northstar.example.com,Displayed sender,Synthetic
-Email,notification@review.example.net,Reply-To and Return-Path,Synthetic
-Domain,review[.]example[.]net,Suspicious destination domain,Synthetic
-Domain,northstar[.]example[.]com,Displayed sender domain,Synthetic
-IP,192.0.2.45,Simulated sending server,Synthetic
-URL,hxxps://review[.]example[.]net/account,Simulated phishing URL,Synthetic
-SHA256,7744662EE2AFE9AC1C24DFBF3C47ABE6D2309100E96AB2504F081CF80AE9B497,Email sample fingerprint,Synthetic
