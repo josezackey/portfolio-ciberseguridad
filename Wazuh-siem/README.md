@@ -34,8 +34,6 @@ Windows Host (VirtualBox)
             Wazuh Agent, SSH logs and FIM
 ```
 
-Both virtual machines use NAT for internet access and a host-only adapter for private lab communication. The subnet above is an example; update it if your configuration differs.
-
 ## Tools and Technologies
 
 | Tool | Purpose |
