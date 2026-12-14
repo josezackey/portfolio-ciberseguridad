@@ -35,7 +35,7 @@ This exercise evaluates the detection of repeated failed SSH authentication atte
 
 ## Evidence
 
-![SSH alerts](Wazuh-siem/screenshots/04-ssh-alerts.png)
+![SSH alerts](../screenshots/04-ssh-alerts.png)
 
 ## Recommended Response
 
