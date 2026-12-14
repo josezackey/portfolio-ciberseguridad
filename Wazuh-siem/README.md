@@ -10,7 +10,6 @@ This project documents a controlled home SOC lab designed to develop practical s
 
 The lab builds on my professional background in network operations, including alarm monitoring, incident troubleshooting and network infrastructure support, and applies these skills to cybersecurity operations.
 
-**Project status:** In progress. Results and screenshots will be added after each test is validated.
 
 ## Objectives
 
