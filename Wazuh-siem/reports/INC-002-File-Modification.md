@@ -31,10 +31,7 @@ This exercise evaluates Wazuh's ability to detect changes to files in a monitore
 
 ## Evidence
 
-<!-- Uncomment after uploading your screenshots:
-![FIM events](../screenshots/06-fim-events.png)
-![File content changes](../screenshots/07-file-changes.png)
--->
+![File integrity events](../screenshots/06-fim-events.png)
 
 ## Recommended Response
 
