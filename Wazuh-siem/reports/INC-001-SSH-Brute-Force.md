@@ -3,7 +3,6 @@
 **Analyst:** José Zacarés Cobos  
 **Environment:** Home SOC Lab  
 **Detection source:** Wazuh SIEM  
-**Status:** Pending validation — controlled simulation
 
 ## Executive Summary
 
@@ -45,4 +44,10 @@ This exercise evaluates the detection of repeated failed SSH authentication atte
 
 ## Conclusion
 
-Pending validation. Document the observed outcome, severity assessment, limitations and whether the simulation can be closed. Do not equate missing evidence with proof that no compromise occurred.
+The simulated SSH password-guessing activity was successfully detected by Wazuh, generating three authentication failure alerts associated with rule ID 5760.
+
+The investigation identified a common source IP address and target account, indicating a pattern consistent with repeated authentication attempts.
+
+Although no successful authentication was observed in the filtered events, this type of activity could potentially lead to unauthorized access if weak credentials were used. The available evidence was insufficient to confirm a brute-force attack or system compromise.
+
+This laboratory demonstrated the effectiveness of Wazuh in detecting suspicious authentication activity and supporting security incident investigations.
